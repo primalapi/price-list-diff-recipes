@@ -1,0 +1,39 @@
+{
+  "previousRows": [
+    {
+      "SKU": "TT-01",
+      "Name": "Tea towel",
+      "Regular price": "8.00"
+    },
+    {
+      "SKU": "MG-02",
+      "Name": "Mug",
+      "Regular price": "12.00"
+    },
+    {
+      "SKU": "MG-02",
+      "Name": "Mug (copy)",
+      "Regular price": "12.00"
+    }
+  ],
+  "currentRows": [
+    {
+      "SKU": "TT-01",
+      "Name": "Tea towel",
+      "Regular price": "9.50"
+    },
+    {
+      "SKU": "MG-02",
+      "Name": "Mug",
+      "Regular price": "12.00"
+    },
+    {
+      "SKU": "",
+      "Name": "Gift box",
+      "Regular price": "20.00"
+    }
+  ],
+  "skuField": "SKU",
+  "priceField": "Regular price",
+  "nameField": "Name"
+}

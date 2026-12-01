@@ -1,0 +1,47 @@
+{
+  "currentRows": [
+    {
+      "Variant SKU": "MUG-BLU",
+      "Title": "Blue mug",
+      "Variant Price": "14.00",
+      "Cost per item": "9.50"
+    },
+    {
+      "Variant SKU": "MUG-RED",
+      "Title": "Red mug",
+      "Variant Price": "12.00",
+      "Cost per item": "11.00"
+    },
+    {
+      "Variant SKU": "MUG-GRN",
+      "Title": "Green mug",
+      "Variant Price": "10.00",
+      "Cost per item": "6.00"
+    }
+  ],
+  "previousRows": [
+    {
+      "Variant SKU": "MUG-BLU",
+      "Title": "Blue mug",
+      "Variant Price": "12.50",
+      "Cost per item": "9.50"
+    },
+    {
+      "Variant SKU": "MUG-RED",
+      "Title": "Red mug",
+      "Variant Price": "12.00",
+      "Cost per item": "8.00"
+    },
+    {
+      "Variant SKU": "MUG-OLD",
+      "Title": "Old mug",
+      "Variant Price": "9.00",
+      "Cost per item": "5.00"
+    }
+  ],
+  "skuField": "Variant SKU",
+  "priceField": "Variant Price",
+  "costField": "Cost per item",
+  "nameField": "Title",
+  "minMarginPct": 20
+}

@@ -1,0 +1,36 @@
+{
+  "previousRows": [
+    {
+      "Artikelnr": "4711",
+      "Bezeichnung": "Kaffeefilter 100x",
+      "VK-Preis": "3,20",
+      "EK-Preis": "2,40"
+    },
+    {
+      "Artikelnr": "4712",
+      "Bezeichnung": "Teekanne",
+      "VK-Preis": "1.249,00",
+      "EK-Preis": "800,00"
+    }
+  ],
+  "currentRows": [
+    {
+      "Artikelnr": "4711",
+      "Bezeichnung": "Kaffeefilter 100x",
+      "VK-Preis": "3,20",
+      "EK-Preis": "2,95"
+    },
+    {
+      "Artikelnr": "4712",
+      "Bezeichnung": "Teekanne",
+      "VK-Preis": "1.199,00",
+      "EK-Preis": "800,00"
+    }
+  ],
+  "skuField": "Artikelnr",
+  "priceField": "VK-Preis",
+  "costField": "EK-Preis",
+  "nameField": "Bezeichnung",
+  "minMarginPct": 15,
+  "decimalSeparator": "comma"
+}
